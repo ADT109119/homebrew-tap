@@ -1,6 +1,6 @@
 cask "xingyu-ime" do
-  version "1.0.5"
-  sha256 "745be7f6190f2ec92c5998dd2cb386f2d219fb24752d813cf2614334dbe722a7"
+  version "1.0.6"
+  sha256 "08ea8a38d11e8713f586052661c1fe04ef602fbfae458e4fccd0fe441abcc574"
 
   url "https://github.com/ADT109119/XingYu-IME/releases/download/v#{version}/XingYuIME-#{version}-universal.zip"
   name "行魚輸入法"
